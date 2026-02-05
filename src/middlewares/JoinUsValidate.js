@@ -7,7 +7,7 @@ export const validateJoinUs = (req, res, next) => {
     });
   }
 
-  const allowedJoinAs = ["trainee", "partner", "member"];
+  const allowedJoinAs = ["individual", "partner", "institution"];
   if (!allowedJoinAs.includes(joinAs)) {
     return res.status(400).json({
       message: "Invalid joinAs value",

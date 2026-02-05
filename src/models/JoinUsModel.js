@@ -27,23 +27,32 @@ const joinUsSchema = new mongoose.Schema(
       required: true,
       trim: true,
     },
+    note: {
+      type: String,
+    },
+    institweb: {
+      type: String,
+    },
 
     phoneNumber: {
       type: String,
       required: true,
       trim: true,
     },
+    employeenumber: {
+      type: Number,
+    },
 
     joinAs: {
       type: String,
-      enum: ["trainee", "partner", "member"],
+      enum: ["individual", "partner", "institution"],
       required: true,
       index: true,
     },
   },
   {
     timestamps: true,
-  }
+  },
 );
 
 joinUsSchema.index({ email: 1, joinAs: 1 });

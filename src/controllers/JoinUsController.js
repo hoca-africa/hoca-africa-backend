@@ -5,24 +5,6 @@ import {
 } from "../services/EmailService.js";
 
 export const SubmitJoinUs = async (req, res) => {
-  // try {
-  //   const joinUs = new JoinUs(req.body);
-  //   await joinUs.save();
-
-  //   // Send emails in parallel
-  //   try {
-  //     await Promise.all([
-  //       SendThankYouEmail({
-  //         name: joinUs.name,
-  //         email: joinUs.email,
-  //         joinAs: joinUs.joinAs,
-  //       }),
-  //       SendAdminNotification(joinUs.toObject()),
-  //     ]);
-  //   } catch (emailError) {
-  //     console.error("Email sending error:", emailError);
-  //   }
-
   try {
     console.log("📝 Creating new JoinUs entry...");
     const joinUs = new JoinUs(req.body);
